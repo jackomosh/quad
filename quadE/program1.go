@@ -1,7 +1,9 @@
 package main
 
-import "piscine"
+import (
+	"QuadE/piscine"
+)
 
 func main() {
-	piscine.QuadE(5,3)
+	piscine.QuadE(5, 3)
 }
