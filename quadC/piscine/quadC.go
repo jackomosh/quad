@@ -1,6 +1,6 @@
 package piscine
 
-import "github.com/01-edu/z01"
+import "github.com/01-edu/z01
 
 func QuadC(x, y int) {
     if x <= 0 || y <= 0 {
