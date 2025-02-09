@@ -1,6 +1,8 @@
 package main
 
-import "piscine"
+import (
+	"quadD/piscine"
+)
 
 func main() {
 	piscine.QuadD(5,1)
