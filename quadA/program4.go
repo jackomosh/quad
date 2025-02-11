@@ -1,6 +1,6 @@
 package main
 
-mport (
+import (
 	"quadA/piscine"
 )
 i
